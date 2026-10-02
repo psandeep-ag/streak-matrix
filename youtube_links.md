@@ -4,3 +4,7 @@ https://github.com/Developer-Y/cs-video-courses
 
 https://www.youtube.com/@yogeshpaul/playlists
 
+https://www.youtube.com/watch?v=VTI-pGGDGow&list=PLupYZ2gCg55GRNpih4tnNuoVk8Oj7FqEH&index=6
+
+https://www.youtube.com/watch?v=UoVxAKkPys0
+
